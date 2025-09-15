@@ -1,6 +1,7 @@
 FROM ubuntu:latest
 LABEL "Author"="Tejesh"
 LABEL "Project"="Website"
+ENV DEBIAN_FRONTEND=noninteractive
 RUN apt update && apt install apache2 git -y
 CMD ["/usr/sbin/apache2ctl", "-D", "FORGROUND"]
 EXPOSE 80
